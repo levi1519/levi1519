@@ -1,7 +1,7 @@
 # Hola, soy Rubén Andrade Contreras 👋
 
-**Ingeniero de Software · Desarrollador Backend (Python / Django)**
-📍 Milagro, Ecuador · ✉️ rubenandraderuben@gmail.com
+**Ingeniero de Software · Desarrollador Python, Backend (Python / Django)**
+📍 Milagro, Ecuador · ✉️ randradec@unemi.edu.ec ✉️rubenandrade@uees.edu.ec  ✉️rubenandraderuben@outlook.com
 
 Ingeniero de Software recién egresado, con una sólida base en desarrollo web y una profunda pasión por la Inteligencia Artificial. Busco un rol de **Desarrollador Junior** en una startup dinámica y de alto crecimiento.
 
